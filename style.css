@@ -1,0 +1,157 @@
+
+/*Nav bar*/
+.navbar {
+    align-items: center;
+    background-color:rgb(248, 212, 218);
+    padding: 10px;
+    width:500px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.nav-btn {
+  display: inline-block;
+  font-weight: bold;
+  color: darkmagenta;
+  background-color: transparent;
+  padding: 5px 5px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+
+/*About section*/
+#about{
+   background-image: linear-gradient(to bottom, rgb(241, 191, 243), rgb(245, 181, 213),rgb(240, 181, 245));
+
+    background-color: papayawhip;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.about-container {
+  max-width: 800px;                  /* limits width for readability */
+  margin: 0 auto;                    /* center horizontally */
+  
+}
+
+#about h1{
+    color: rebeccapurple;
+    font-weight: bold;
+}
+
+#about h4{
+    color:palevioletred;
+}
+
+/*menu section*/
+#menu{
+     
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+#menu h1{
+      color: rebeccapurple;
+    font-weight: bold;
+}
+
+#menu h4{
+    color: rebeccapurple;
+    font-weight: bold;
+}
+
+.polaroid {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 70%;
+  margin: 20px auto;
+  background-color: white;
+  border-radius: 15px;
+  overflow: hidden;
+  padding: 15px;
+}
+
+.about-img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.container {
+  text-align: left;
+}
+#menu ul{ 
+    text-align: center;
+    color: palevioletred;
+
+}
+
+#order{
+    background-image: linear-gradient(to bottom, rgb(51, 0, 53), rgb(89, 0, 100),rgb(125, 2, 136));
+    text-align: center;
+}
+
+#order h1{
+    color: palevioletred;
+    font-weight: bold;
+} 
+
+#order h4{
+     color: palevioletred;
+    font-weight: bold;
+}
+
+#order u{
+     color: lightpink;
+    font-weight: bold; 
+}
+
+#order label{
+     text-align: center;
+    color: lightpink;
+
+}
+
+#order option{
+     text-align: center;
+    color: rebeccapurple;
+}
+
+#order textarea{
+     text-align: center;
+    color: rebeccapurple;
+}
+
+#contact{
+    background-color: rgba(255, 182, 193, 0.61);
+}
+
+#contact h1{
+    color: purple;
+    font-weight: bold;
+}
+
+#contact h4{
+    color: purple;
+}
+
+#contact form{
+    color: rgb(54, 1, 50);
+}
+
+#contact textarea{
+    color: rgb(36, 1, 33);
+}
+
+#contact button{
+    background-color: rgb(179, 122, 236);
+     border-radius: 12px;
+    text-align: center;
+    color: rgb(80, 3, 80);
+}
+
